@@ -1,0 +1,21 @@
+# Arabic TV playlist
+
+A snapshot of the public [IPTV-org Arabic playlist](https://iptv-org.github.io/iptv/languages/ara.m3u), with Imgur-hosted channel logos copied to this repository so NexoTV can load them through its image service.
+
+## Playlist URL
+
+https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/arabic.m3u
+
+Paste this URL into NexoTV's M3U playlist field. Generate the configured add-on link, then use that link in your player.
+
+## Scope
+
+- 358 playlist entries at preparation time.
+- 275 distinct Imgur logo URLs replaced with repository image URLs.
+- Channel names and stream URLs preserved.
+- Other logo URLs preserved.
+- No personal add-on links, API keys or account credentials included.
+
+This is a snapshot, not an automatically updating mirror. Channel availability may change. The stream URLs are supplied by IPTV-org; this repository does not host video. Channel logos belong to their respective owners.
+
+Original source and attribution: https://github.com/iptv-org/iptv
