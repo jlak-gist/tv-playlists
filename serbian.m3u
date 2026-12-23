@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="EuronewsSerbia.rs@SD" tvg-logo="https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/logos/276c0b32c62b5f08f316.png" http-referrer="https://www.euronews.rs/tv-uzivo" http-user-agent="Mozilla/5.0" group-title="News",Euronews Serbia
+#EXTVLCOPT:http-referrer=https://www.euronews.rs/tv-uzivo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://media-euronews-portal.ott.solutions/euronews-rs/public_stream/chunks.m3u8
+#EXTINF:-1 tvg-id="Happy.rs@SD" tvg-logo="https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/logos/a01df882003d7c549747.png" group-title="General",Happy TV
+https://stream1.happytv.rs/Happytv/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="Pink.rs@SD" tvg-logo="https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/logos/c966c14de952a42f274f.png" group-title="General",Pink TV
+https://edge8.pink.rs/pinktv/index.m3u8
 #EXTINF:-1 tvg-id="BelleAmie.rs@SD" tvg-logo="https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/logos/3ce0f15e9fb499305dde.png" group-title="General",Belle Amie (1080p)
 http://93.86.254.37:52935/live/web/playlist.m3u8
 #EXTINF:-1 tvg-id="EbSPlus.be@SD" tvg-logo="https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/logos/bd0d7124a761f0151db3.png" group-title="Legislative",EbS+ (1080p)

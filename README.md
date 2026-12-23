@@ -24,4 +24,6 @@ Original source and attribution: https://github.com/iptv-org/iptv
 
 https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/serbian.m3u
 
-Snapshot of the [IPTV-org Serbian-language playlist](https://iptv-org.github.io/iptv/languages/srp.m3u), with 31 entries and 30 Imgur logos mirrored in this repository. Excludes selected paid-channel and questionable relay entries. Stream availability may change; playback has not been verified.
+Snapshot of the [IPTV-org Serbian-language playlist](https://iptv-org.github.io/iptv/languages/srp.m3u), with 34 entries and 33 Imgur logos mirrored in this repository. Excludes selected paid-channel and questionable relay entries. Stream availability may change; playback has not been verified.
+
+Additional national channels: Euronews Serbia returned a valid HLS playlist at the time of checking. Pink TV and Happy TV are broadcaster-domain feeds whose connectivity could not be verified. For N1 and Nova, the [official diaspora player](https://n1nova.live/) provides browser-based viewing; stable public M3U URLs were not confirmed. Prva and B92 public direct streams were not confirmed.
