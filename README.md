@@ -19,3 +19,9 @@ Paste this URL into NexoTV's M3U playlist field. Generate the configured add-on 
 This is a snapshot, not an automatically updating mirror. Channel availability may change. The stream URLs are supplied by IPTV-org; this repository does not host video. Channel logos belong to their respective owners.
 
 Original source and attribution: https://github.com/iptv-org/iptv
+
+## Serbian TV playlist
+
+https://raw.githubusercontent.com/jlak-gist/tv-playlists/main/serbian.m3u
+
+Snapshot of the [IPTV-org Serbian-language playlist](https://iptv-org.github.io/iptv/languages/srp.m3u), with 31 entries and 30 Imgur logos mirrored in this repository. Excludes selected paid-channel and questionable relay entries. Stream availability may change; playback has not been verified.
